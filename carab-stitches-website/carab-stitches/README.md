@@ -37,7 +37,7 @@ Product image placeholders are intentionally used until you add approved product
 - Add genuine product photography and size/colour variants.
 - Add the business WhatsApp number, email and social links in `config.js`.
 - Configure Apps Script and verify a test order is stored.
-- Publish the folder on a static host such as Vercel or Netlify. Node.js is only needed for local preview or if you later add a server-side API.
+- For Vercel, set the project Root Directory to `carab-stitches-website/carab-stitches` and use the **Other** framework preset. The site is served as static files; Node.js is only needed for local preview or if you later add a server-side API.
 - Add your delivery, returns, privacy and payment policies before accepting paid orders.
 
 ## Notes

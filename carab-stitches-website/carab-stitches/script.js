@@ -1,13 +1,13 @@
 const CONFIG = window.CARAB_CONFIG || {};
 const products = [
- {id:"CS001",name:"Two-Pieces Khimar",category:"Khimar",price:30000,description:"A graceful, flowing khimar designed for comfortable everyday coverage.",tag:"BESTSELLER",image:"images/Two%20Pieces%202.jpg",imageAlt:"Pink flowing khimar set"},
- {id:"CS002",name:"Fadeelah Set",category:"Jilbab",price:50000,description:"A refined two-piece set for a beautifully coordinated look.",tag:"FEATURED",image:"images/Two%20pieces%203.jpg",imageAlt:"Beige and black two-piece jilbab"},
- {id:"CS003",name:"Premium Linen Abaya",category:"Abaya",price:20000,description:"A relaxed, elegant silhouette with a timeless finish.",tag:"POPULAR",image:"images/Yellow%20Abaya.jpg",imageAlt:"Golden yellow abaya on a mannequin"},
- {id:"CS004",name:"Single Layer Niqab",category:"Niqab",price:4000,description:"Soft, breathable comfort for your everyday wardrobe.",tag:"ESSENTIAL",image:"images/Jilbab%201.jpg",imageAlt:"Teal niqab with face veil"},
- {id:"CS005",name:"Everyday Modest Hijab",category:"Hijab",price:5000,description:"An easy-to-style essential with a soft, beautiful drape.",tag:"ESSENTIAL",image:"images/Small%20Hijabs.jpg",imageAlt:"Selection of colorful hijabs"},
- {id:"CS006",name:"Custom Made Abaya",category:"Abaya",price:50000,description:"An elevated modest look for gatherings and special moments.",tag:"NEW",image:"images/Jilbab%204.jpg",imageAlt:"Elegant purple and taupe abaya styles"},
- {id:"CS007",name:"Classical Bridals",category:"Bridals",price:250000,description:"A versatile open abaya, made to layer with ease.",tag:"CLASSIC",image:"images/White%20Wedding%20Gown.jpg",imageAlt:"White embroidered flowing abaya"},
- {id:"CS008",name:"Full Egyptian Jilbab",category:"Jilbab",price:20000,description:"Comfort-led tailoring with a clean, graceful finish.",tag:"POPULAR",image:"images/Jilbab%206.jpg",imageAlt:"Gray flowing everyday jilbab"}
+ {id:"CS001",name:"Two-Pieces Khimar",category:"Khimar",price:30000,description:"A graceful, flowing khimar designed for comfortable everyday coverage.",tag:"BESTSELLER",image:"Images/Two%20Pieces%202.jpg",imageAlt:"Pink flowing khimar set"},
+ {id:"CS002",name:"Fadeelah Set",category:"Jilbab",price:50000,description:"A refined two-piece set for a beautifully coordinated look.",tag:"FEATURED",image:"Images/Two%20pieces%203.jpg",imageAlt:"Beige and black two-piece jilbab"},
+ {id:"CS003",name:"Premium Linen Abaya",category:"Abaya",price:20000,description:"A relaxed, elegant silhouette with a timeless finish.",tag:"POPULAR",image:"Images/Yellow%20Abaya.jpg",imageAlt:"Golden yellow abaya on a mannequin"},
+ {id:"CS004",name:"Single Layer Niqab",category:"Niqab",price:4000,description:"Soft, breathable comfort for your everyday wardrobe.",tag:"ESSENTIAL",image:"Images/Jilbab%201.jpg",imageAlt:"Teal niqab with face veil"},
+ {id:"CS005",name:"Everyday Modest Hijab",category:"Hijab",price:5000,description:"An easy-to-style essential with a soft, beautiful drape.",tag:"ESSENTIAL",image:"Images/Small%20Hijabs.jpg",imageAlt:"Selection of colorful hijabs"},
+ {id:"CS006",name:"Custom Made Abaya",category:"Abaya",price:50000,description:"An elevated modest look for gatherings and special moments.",tag:"NEW",image:"Images/Jilbab%204.jpg",imageAlt:"Elegant purple and taupe abaya styles"},
+ {id:"CS007",name:"Classical Bridals",category:"Bridals",price:250000,description:"A versatile open abaya, made to layer with ease.",tag:"CLASSIC",image:"Images/White%20Wedding%20Gown.jpg",imageAlt:"White embroidered flowing abaya"},
+ {id:"CS008",name:"Full Egyptian Jilbab",category:"Jilbab",price:20000,description:"Comfort-led tailoring with a clean, graceful finish.",tag:"POPULAR",image:"Images/Jilbab%206.jpg",imageAlt:"Gray flowing everyday jilbab"}
 ];
 const money = n => "₦" + Number(n).toLocaleString("en-NG");
 const readStore = (key, fallback=[]) => {try{return JSON.parse(localStorage.getItem(key))||fallback}catch{return fallback}};
