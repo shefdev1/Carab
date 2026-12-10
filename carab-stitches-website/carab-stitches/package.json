@@ -1,0 +1,12 @@
+{
+  "name": "carab-stitches-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive Carab Stitches modest fashion storefront",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
