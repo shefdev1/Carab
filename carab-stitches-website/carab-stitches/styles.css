@@ -28,3 +28,8 @@
 @media(max-width:760px){.custom-note{width:160px;height:160px}}
 @media(max-width:430px){.custom-note{width:130px;height:130px}}
 #orderFeedback,#consultFeedback{font-size:14px}
+.category-card{overflow:hidden;transition:transform .25s,background .25s,box-shadow .25s}
+.category-card:hover,.category-card:focus-visible{transform:translateY(-5px);background:#f0e8d5;box-shadow:0 10px 24px #241b0c14}
+.category-card:focus-visible{outline:2px solid var(--gold-dark);outline-offset:3px}
+.category-art{border-radius:0;transition:transform .3s ease}
+.category-card:hover .category-art,.category-card:focus-visible .category-art{transform:scale(1.04)}
