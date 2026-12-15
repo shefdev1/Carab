@@ -75,3 +75,13 @@ $("#phoneFooter").href=wa?`tel:${wa.replace(/\D/g,"")}`:"#";$("#phoneFooter").st
 if(CONFIG.TIKTOK_URL&&$("#tiktokLink"))$("#tiktokLink").href=CONFIG.TIKTOK_URL;
 if(CONFIG.BUSINESS_EMAIL){$("#footerContact").textContent=CONFIG.BUSINESS_EMAIL;$("#footerContact").href=`mailto:${CONFIG.BUSINESS_EMAIL}`}
 updateCounts();renderProducts();renderCart();
+const cursorFollower=$("#cursorFollower");
+if(cursorFollower&&window.matchMedia("(hover: hover) and (pointer: fine)").matches&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+ window.addEventListener("pointermove",e=>{
+  if(e.pointerType!=="mouse")return;
+  cursorFollower.style.transform=`translate3d(${e.clientX}px,${e.clientY}px,0) translate(-50%,-50%)`;
+  cursorFollower.classList.add("is-visible");
+ });
+ document.documentElement.addEventListener("pointerleave",()=>cursorFollower.classList.remove("is-visible"));
+ document.documentElement.addEventListener("pointerenter",()=>cursorFollower.classList.add("is-visible"));
+}
