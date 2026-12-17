@@ -78,7 +78,7 @@ updateCounts();renderProducts();renderCart();
 const heroSlides=[
  {src:"Images/Black%20Jilbab.jpeg",alt:"Black jilbab"},
  {src:"Images/Blue%20Wedding%20Gown.jpeg",alt:"Blue wedding gown"},
- {src:"Images/White%20Gown.jpeg",alt:"White gown"}
+ {src:"Images/Wine Jilbab.jpeg",alt:"Wine Jilbab"}
 ];
 let heroSlideIndex=0;
 const heroImage=$("#heroSlide");
