@@ -75,3 +75,15 @@ $("#phoneFooter").href=wa?`tel:${wa.replace(/\D/g,"")}`:"#";$("#phoneFooter").st
 if(CONFIG.TIKTOK_URL&&$("#tiktokLink"))$("#tiktokLink").href=CONFIG.TIKTOK_URL;
 if(CONFIG.BUSINESS_EMAIL){$("#footerContact").textContent=CONFIG.BUSINESS_EMAIL;$("#footerContact").href=`mailto:${CONFIG.BUSINESS_EMAIL}`}
 updateCounts();renderProducts();renderCart();
+const heroSlides=[
+ {src:"Images/Black%20Jilbab.jpeg",alt:"Black jilbab"},
+ {src:"Images/Blue%20Wedding%20Gown.jpeg",alt:"Blue wedding gown"},
+ {src:"Images/White%20Gown.jpeg",alt:"White gown"}
+];
+let heroSlideIndex=0;
+const heroImage=$("#heroSlide");
+setInterval(()=>{
+ heroSlideIndex=(heroSlideIndex+1)%heroSlides.length;
+ heroImage.src=heroSlides[heroSlideIndex].src;
+ heroImage.alt=heroSlides[heroSlideIndex].alt;
+},4000);
