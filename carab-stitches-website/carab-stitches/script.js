@@ -78,19 +78,35 @@ updateCounts();renderProducts();renderCart();
 const heroSlides=[
  {src:"Images/Black%20Jilbab.jpeg",alt:"Black jilbab"},
  {src:"Images/Blue%20Wedding%20Gown.jpeg",alt:"Blue wedding gown"},
- {src:"Images/Wine Jilbab.jpeg",alt:"Wine Jilbab"}
+ {src:"Images/Wine%20Jilbab.jpeg",alt:"Wine Jilbab"}
 ];
-const heroVideo=$("#heroSlide");
-setTimeout(()=>{
- let heroSlideIndex=0;
+let heroMedia=$("#heroSlide"),heroSlideIndex=0;
+function showNextHeroImage(){
+ const slide=heroSlides[heroSlideIndex];
  const heroImage=document.createElement("img");
  heroImage.id="heroSlide";
- heroImage.src=heroSlides[heroSlideIndex].src;
- heroImage.alt=heroSlides[heroSlideIndex].alt;
- heroVideo.replaceWith(heroImage);
- setInterval(()=>{
-  heroSlideIndex=(heroSlideIndex+1)%heroSlides.length;
-  heroImage.src=heroSlides[heroSlideIndex].src;
-  heroImage.alt=heroSlides[heroSlideIndex].alt;
+ heroImage.src=slide.src;
+ heroImage.alt=slide.alt;
+ heroMedia.replaceWith(heroImage);
+ heroMedia=heroImage;
+ heroSlideIndex++;
+ setTimeout(()=>{
+  if(heroSlideIndex===heroSlides.length){
+   heroSlideIndex=0;
+   showHeroVideo();
+  }else showNextHeroImage();
  },4000);
-},6000);
+}
+function showHeroVideo(){
+ const video=document.createElement("video");
+ video.id="heroSlide";
+ video.src="Images/Intro%20Video.mp4";
+ video.autoplay=true;
+ video.muted=true;
+ video.playsInline=true;
+ video.setAttribute("aria-label","Intro Video");
+ heroMedia.replaceWith(video);
+ heroMedia=video;
+ setTimeout(showNextHeroImage,6000);
+}
+setTimeout(showNextHeroImage,6000);
