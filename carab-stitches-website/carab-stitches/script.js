@@ -80,10 +80,17 @@ const heroSlides=[
  {src:"Images/Blue%20Wedding%20Gown.jpeg",alt:"Blue wedding gown"},
  {src:"Images/Wine Jilbab.jpeg",alt:"Wine Jilbab"}
 ];
-let heroSlideIndex=0;
-const heroImage=$("#heroSlide");
-setInterval(()=>{
- heroSlideIndex=(heroSlideIndex+1)%heroSlides.length;
+const heroVideo=$("#heroSlide");
+setTimeout(()=>{
+ let heroSlideIndex=0;
+ const heroImage=document.createElement("img");
+ heroImage.id="heroSlide";
  heroImage.src=heroSlides[heroSlideIndex].src;
  heroImage.alt=heroSlides[heroSlideIndex].alt;
-},4000);
+ heroVideo.replaceWith(heroImage);
+ setInterval(()=>{
+  heroSlideIndex=(heroSlideIndex+1)%heroSlides.length;
+  heroImage.src=heroSlides[heroSlideIndex].src;
+  heroImage.alt=heroSlides[heroSlideIndex].alt;
+ },4000);
+},6000);
