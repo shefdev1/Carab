@@ -19,7 +19,7 @@
     </a>
     <nav class="gallery-actions" aria-label="Page navigation">
       <button class="btn btn-light" type="button" onclick="history.back()">Go back</button>
-      <a class="btn btn-dark" href="index.html">Go to Home</a>
+      <a class="btn btn-dark gallery-home-link" href="index.html">Go to Home</a>
     </nav>
   </header>
   <main class="gallery-main">
@@ -69,5 +69,10 @@
       <figure class="gallery-card"><img src="Images/Our%20Gallery/C1%20%2838%29.jpeg" alt="Carab Stitches gallery photo 38" loading="lazy" decoding="async"></figure>
     </div>
   </main>
+  <dialog class="gallery-viewer" aria-label="Full-size gallery image">
+    <button class="gallery-viewer-close" type="button" aria-label="Close image viewer">×</button>
+    <img class="gallery-viewer-image" alt="">
+  </dialog>
+  <script src="gallery.js" defer></script>
 </body>
 </html>
