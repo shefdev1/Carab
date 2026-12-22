@@ -76,8 +76,8 @@ if(CONFIG.TIKTOK_URL&&$("#tiktokLink"))$("#tiktokLink").href=CONFIG.TIKTOK_URL;
 if(CONFIG.BUSINESS_EMAIL){$("#footerContact").textContent=CONFIG.BUSINESS_EMAIL;$("#footerContact").href=`mailto:${CONFIG.BUSINESS_EMAIL}`}
 updateCounts();renderProducts();renderCart();
 const heroSlides=[
- {src:"Images/Black%20Jilbab.jpeg",alt:"Black jilbab"},
  {src:"Images/Blue%20Wedding%20Gown.jpeg",alt:"Blue wedding gown"},
+ {src:"Images/Black%20Jilbab.jpeg",alt:"Black jilbab"},
  {src:"Images/Wine%20Jilbab.jpeg",alt:"Wine Jilbab"}
 ];
 let heroMedia=$("#heroSlide"),heroSlideIndex=0;
