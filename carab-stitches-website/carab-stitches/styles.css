@@ -56,3 +56,12 @@
 .gallery-home-link{padding:10px 16px}
 @media(max-width:600px){.gallery-viewer{padding:48px 12px 20px}.gallery-viewer-close{top:8px;right:10px}}
 @media(max-width:600px){.gallery-home-link{flex:0 0 auto;padding:10px 12px}}
+@media(max-width:760px){.menu-toggle{width:42px;height:42px;display:grid;place-items:center;align-self:center;border:1px solid #b99732;border-radius:12px;background:var(--gold);color:var(--ink);box-shadow:0 3px 10px #241b0c1a;line-height:1;cursor:pointer}.menu-toggle:focus-visible{outline:2px solid var(--ink);outline-offset:3px}}
+.site-header{top:12px;width:min(1180px,calc(100% - 32px));margin:12px auto 0;padding:0 24px;border:1px solid #eeeae2;border-radius:24px;box-shadow:0 8px 28px rgba(0,0,0,.14)}
+@media(max-width:760px){.site-header{top:10px;width:calc(100% - 24px);margin-top:10px;padding:0 12px;border-radius:18px}}
+.gallery-header{position:sticky;top:12px;z-index:20;width:min(1180px,calc(100% - 32px));margin:12px auto 0;padding:12px 24px;border:1px solid #eeeae2;border-radius:24px;box-shadow:0 8px 28px rgba(0,0,0,.14)}
+@media(max-width:760px){.gallery-header{top:10px;width:calc(100% - 24px);margin-top:10px;padding:0 12px;border-radius:18px;height:58px;min-height:58px}.gallery-header .brand-logo{width:42px;height:42px}}
+.gallery-header{height:68px;min-height:68px;padding:0 24px}
+.gallery-header .brand-logo{width:48px;height:48px}
+@media(max-width:600px){.gallery-header{height:58px;min-height:58px;align-items:center;flex-direction:row;gap:8px;padding:0 10px}.gallery-header .brand-logo{width:36px;height:36px}.gallery-header .brand{gap:5px;font-size:clamp(9px,2.8vw,11px);letter-spacing:.3px;white-space:nowrap}.gallery-actions{width:auto;gap:4px;flex:0 0 auto}.gallery-actions .btn{flex:0 0 auto;padding:8px clamp(4px,1.5vw,6px);font-size:clamp(8px,2.5vw,10px);white-space:nowrap}}
+@media(max-width:360px){.gallery-header .brand-logo{width:32px;height:32px}.gallery-header .brand{font-size:9px}.gallery-actions .btn{font-size:8px;padding:8px 4px}}
