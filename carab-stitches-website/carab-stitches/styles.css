@@ -65,3 +65,10 @@
 .gallery-header .brand-logo{width:48px;height:48px}
 @media(max-width:600px){.gallery-header{height:58px;min-height:58px;align-items:center;flex-direction:row;gap:8px;padding:0 10px}.gallery-header .brand-logo{width:36px;height:36px}.gallery-header .brand{gap:5px;font-size:clamp(9px,2.8vw,11px);letter-spacing:.3px;white-space:nowrap}.gallery-actions{width:auto;gap:4px;flex:0 0 auto}.gallery-actions .btn{flex:0 0 auto;padding:8px clamp(4px,1.5vw,6px);font-size:clamp(8px,2.5vw,10px);white-space:nowrap}}
 @media(max-width:360px){.gallery-header .brand-logo{width:32px;height:32px}.gallery-header .brand{font-size:9px}.gallery-actions .btn{font-size:8px;padding:8px 4px}}
+.btn{transition:transform .2s,background .2s,color .2s}
+.btn:hover,.btn:focus-visible{background:var(--gold);color:var(--ink)}
+.add-btn{transition:background .2s,color .2s}
+.add-btn:hover,.add-btn:focus-visible{background:var(--gold);color:var(--ink)}
+.text-link{transition:color .2s}
+.text-link:hover,.text-link:focus-visible{color:var(--gold)}
+.newsletter .btn-light:hover,.newsletter .btn-light:focus-visible,.feature-copy .btn-light:hover,.feature-copy .btn-light:focus-visible{background:var(--ink);color:var(--gold)}
