@@ -9,7 +9,7 @@
 .site-header .brand-logo{width:48px;height:48px}
 @media(max-width:760px){.site-header .brand-logo{width:42px;height:42px}}
 .floating-help svg{display:block;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.copyright{display:block;text-align:center;white-space:nowrap}
+.copyright{display:block;grid-column:1/-1;width:100%;border-top:1px solid #ffffff20;padding-top:18px;margin-top:15px;text-align:center;white-space:nowrap}
 .site-header{height:68px}
 @media(max-width:760px){.site-header{height:58px}.main-nav{top:58px}}
 .category-art{display:block;width:100%;height:auto;aspect-ratio:1/1.12;object-fit:cover}

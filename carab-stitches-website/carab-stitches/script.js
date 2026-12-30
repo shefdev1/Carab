@@ -110,4 +110,4 @@ function showHeroVideo(){
  setTimeout(showNextHeroImage,6000);
 }
 setTimeout(showNextHeroImage,6000);
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("year").textContent = `© ${new Date().getFullYear()} Carab Stitches. All rights reserved.`;
