@@ -10,6 +10,7 @@
 @media(max-width:760px){.site-header .brand-logo{width:42px;height:42px}}
 .floating-help svg{display:block;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .copyright{display:block;grid-column:1/-1;width:100%;border-top:1px solid #ffffff20;padding-top:18px;margin-top:15px;text-align:center;white-space:nowrap}
+@media(max-width:760px){.footer .copyright{display:block;grid-column:1/-1;order:99;width:100%;margin:15px 0 0;padding:16px 0 0;border-top:1px solid #ffffff20;text-align:center;white-space:nowrap;overflow:hidden;font-size:9px;line-height:1.4}}
 .site-header{height:68px}
 @media(max-width:760px){.site-header{height:58px}.main-nav{top:58px}}
 .category-art{display:block;width:100%;height:auto;aspect-ratio:1/1.12;object-fit:cover}
